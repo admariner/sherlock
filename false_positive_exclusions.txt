@@ -1,9 +1,9 @@
+APClips
 Airliners
 AniWorld
 Apple Developer
 Apple Discussions
 Archive.org
-Carrd
 Championat
 Chatujme.cz
 Codolio
@@ -16,6 +16,7 @@ Hubski
 Instapaper
 Linktree
 Memrise
+Minecraft
 ObservableHQ
 Odysee
 PCGamer
@@ -23,7 +24,6 @@ Rarible
 Realmeye
 Reddit
 ReverbNation
-RocketTube
 Scribd
 Shelf
 SlideShare
@@ -44,4 +44,4 @@ mercadolivre
 opennet
 phpRU
 social.tchncs.de
-threads
+xHamster
